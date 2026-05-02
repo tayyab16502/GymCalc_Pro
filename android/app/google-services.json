@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "581152769478",
+    "project_id": "gymcalc-pro",
+    "storage_bucket": "gymcalc-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581152769478:android:8aa0dab291d06970fa9ec7",
+        "android_client_info": {
+          "package_name": "com.example.gymcalc_pro"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "581152769478-r21b3t199occhkn3r7nu1tfbhnvstnvr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gymcalc_pro",
+            "certificate_hash": "4411ad054d0871b2e9774766394ee9cd5e72b041"
+          }
+        },
+        {
+          "client_id": "581152769478-g7kdgjpprv8eu75690t71ro8j6u2vksc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZuH27uLjLSYbsva8-v2dvQX0CCGDlceQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "581152769478-g7kdgjpprv8eu75690t71ro8j6u2vksc.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "581152769478-chqmn3aukb3oc4e227tcue3rjkjuc350.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.gymcalcPro"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
